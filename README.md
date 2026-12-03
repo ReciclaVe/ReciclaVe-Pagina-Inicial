@@ -1,2 +1,0 @@
-# ReciclaVe-Pagina-Inicial
-simon
